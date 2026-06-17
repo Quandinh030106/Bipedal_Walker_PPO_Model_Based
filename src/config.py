@@ -36,3 +36,11 @@ class Config:
     
     # Thiết bị chạy
     DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    
+    # Model-Based RL Configs (Dynamics World Model)
+    DYNAMICS_HIDDEN_DIM = 512     # Kích thước mạng ẩn cho Dynamics Model
+    DYNAMICS_LR = 1e-3            # Tốc độ học Dynamics Model
+    DYNAMICS_EPOCHS = 60          # Số epoch học Dynamics Model
+    DYNAMICS_BATCH_SIZE = 256     # Batch size học Dynamics Model
+    OFFLINE_EPISODES = 150        # Số episode tương tác môi trường thật để lấy dữ liệu
+    IMAGINED_ROLLOUT_LIMIT = 50   # Số bước tối đa robot có thể tưởng tượng trước khi reset để tránh sai số tích lũy

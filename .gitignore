@@ -6,3 +6,4 @@ web_app/__pycache__/
 web_app/static/eval_session-episode-*.mp4
 web_app/static/demo.mp4
 .ipynb_checkpoints/
+videos_wind/

@@ -216,9 +216,9 @@ def read_root(request: Request):
     video_exists = os.path.exists("web_app/static/demo.mp4")
     
     return templates.TemplateResponse(
-        "index.html", 
-        {
-            "request": request, 
+        request=request,
+        name="index.html", 
+        context={
             "model_exists": model_exists,
             "video_exists": video_exists,
             "config": {
